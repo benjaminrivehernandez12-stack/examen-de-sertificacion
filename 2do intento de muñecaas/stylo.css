@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* HEADER SUPERIOR */
+.top-header {
+    background: #d8a9b8;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 32px;
+}
+
+.contact span {
+    font-weight: bold;
+}
+
+/* NAV */
+.main-nav {
+    background: #f7e8ef;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+.search input {
+    padding: 7px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.search button {
+    padding: 7px 12px;
+    background: #c587a0;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.count {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* SECCIÓN PRODUCTOS */
+.header-products {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 40px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 40px;
+}
+
+.product-card {
+    background: #f2f2f2;
+    width: 200px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.img-box {
+    width: 100%;
+    height: 120px;
+    background: white;
+    border: 2px solid black;
+    margin-bottom: 10px;
+}
+
+.add-cart {
+    margin-top: 10px;
+    background: #d7a7b7;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    background: #d8a9b8;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-icon {
+    font-size: 40px;
+}
+
+.footer-actions span {
+    margin-left: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
